@@ -1,0 +1,11 @@
+#+TITLE: Design
+#+AUTHOR: Chihiro Kitagaki
+#+DATE: [2015-10-16]
+
+* クラス図
+  ![class diagram](DB/data/perican_class_diagram.pdf "class diagram")
+
+  [注釈]
+  Perican::Resourceが利用する外部ライブラリについて，
+  クラスのカラムとメソッドを省略してクラス名のみを記載しています．
+  たとえば，Perican::Resource::Mailの利用するライブラリはNet::IMAPとMailの2つです．
