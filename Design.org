@@ -3,7 +3,8 @@
 #+DATE: [2015-10-16]
 
 * クラス図
-  ![class diagram](DB/data/perican_class_diagram.pdf "class diagram")
+
+  ![class diagram](wiki/DB/data/perican_class_diagram.pdf)
 
   [注釈]
   Perican::Resourceが利用する外部ライブラリについて，
