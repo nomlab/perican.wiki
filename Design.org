@@ -4,7 +4,7 @@
 
 * クラス図
 
-  [[wiki/DB/data/perican_class_diagram.pdf][クラス図]]
+  [[../DB/data/perican_class_diagram.pdf][クラス図]]
 
   [注釈]
   Perican::Resourceが利用する外部ライブラリについて，
